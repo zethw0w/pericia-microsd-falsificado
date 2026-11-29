@@ -1,0 +1,8 @@
+﻿[2026-11-28 11:39:27] === Criação manual de partição ===
+[2026-11-28 11:39:27] Disco 8: MXT-USB Storage Device | 67108864000 bytes | 131072000 setores
+[2026-11-28 11:39:27] Setor 0 atual: assinatura=11aa | tabela zerada=True
+[2026-11-28 11:39:27] Novo MBR: partição tipo 0x07, LBA 2048, 131069952 setores (62.5 GiB anunciados), assinatura e0f46d17
+[2026-11-28 11:40:18] Setor 0 gravado e conferido.
+[2026-11-28 11:40:22] Partição 1: offset 1048576, tamanho 67107815424, letra J
+[2026-11-28 11:40:22] Format-Volume exFAT (rápida)...
+[2026-11-28 11:40:25] Pronto: J: 'H2TEST' exFAT | tamanho 67104669696 | livre 67103883264

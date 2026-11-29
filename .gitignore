@@ -1,0 +1,7 @@
+# Evidências brutas (imagens de disco) nunca vão para o GitHub
+*.img
+*.dd
+*.E01
+evidence/**/recovered/
+# Log da 1ª aquisição: 55 MB com a lista de cada LBA ilegível (resumo no README)
+evidence/sd_inicio.log

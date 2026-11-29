@@ -1,0 +1,15 @@
+﻿[2026-11-28 11:35:35] === DiagnÃ³stico de escrita ===
+[2026-11-28 11:35:35] Disco 8: MXT-USB Storage Device | IsReadOnly=False | Operational=Online | Health=Healthy | Estilo=MBR
+[2026-11-28 11:35:35]   PartiÃ§Ã£o 1: letra=J offset=0 tamanho=67108864000 MbrType=4
+[2026-11-28 11:37:09] === Diagnóstico de escrita ===
+[2026-11-28 11:37:09] Disco 8: MXT-USB Storage Device | IsReadOnly=False | Operational=Online | Health=Healthy | Estilo=MBR
+[2026-11-28 11:37:09]   Partição 1: letra=J offset=0 tamanho=67108864000 MbrType=4
+[2026-11-28 11:37:11] Leitura dos primeiros 8 MiB: 0 de 128 blocos de 64 KiB ilegíveis
+[2026-11-28 11:37:26] Primeiros 8 MiB vs evidência: 1 setores diferentes (LBAs: 0)
+[2026-11-28 11:37:26]   MBR atual, tabela (446..509): 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+[2026-11-28 11:37:26]   MBR evid., tabela (446..509): 00 00 01 80 0c 03 e0 ff 00 40 00 00 00 00 10 00 00 03 e0 ff 83 03 e0 ff 00 40 10 00 00 00 50 00 00 a4 5d 88 07 fe ff ff 00 40 60 00 00 b8 6f 07 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+[2026-11-28 11:37:26] Teste de escrita (área fora de partições):
+[2026-11-28 11:37:26]   escrita em 1048576 : sem erro do Windows
+[2026-11-28 11:37:27]   releitura em 1048576: GRAVOU CORRETAMENTE | primeiros bytes: 53 44 2d 52 45 43 4f 56 45 52 59 20 57 52 49 54 45 20 54 45 53 54 20 32
+[2026-11-28 11:37:27]   escrita em 2097152 : sem erro do Windows
+[2026-11-28 11:37:28]   releitura em 2097152: GRAVOU CORRETAMENTE | primeiros bytes: 53 44 2d 52 45 43 4f 56 45 52 59 20 57 52 49 54 45 20 54 45 53 54 20 32

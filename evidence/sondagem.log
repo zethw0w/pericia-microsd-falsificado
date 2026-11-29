@@ -1,0 +1,16 @@
+﻿[2026-11-28 10:51:09] === Sondagem do microSD ===
+[2026-11-28 10:51:10] Disco 8: MXT-USB Storage Device | 67108864000 bytes | Health=Healthy | Status=Online
+[2026-11-28 10:51:10] OK    controle_MBR                 off=0               136 ms  nao-zero=   98 0xFF=    5 sha=aff7f9e5c4928db4 head=[fa b8 00 10 8e d0 bc 00 b0 b8 00 00 8e d8 8e c0]
+[2026-11-28 10:51:10] OK    controle_bootfs_64MiB        off=67108864         44 ms  nao-zero=60203 0xFF=  577 sha=5aeba5af55af99b0 head=[8f 00 81 24 93 28 01 82 8b 4c 83 26 43 b1 00 01]
+[2026-11-28 10:51:10] OK    p2_inicio_superbloco         off=545259520        50 ms  nao-zero=65536 0xFF=  256 sha=950015c3a26876a0 head=[3a 71 cd 66 a5 fb 76 34 9b ee 01 91 04 64 ba c3] ext4_magic=0xba63
+[2026-11-28 10:51:10] OK    p2_meio                      off=1887436800       38 ms  nao-zero=65408 0xFF=  384 sha=0090e855e74b43cd head=[14 c8 a9 f7 8b 42 12 a5 b5 57 65 00 2a dd de 52] ext4_magic=0x034d
+[2026-11-28 10:51:10] OK    p3_inicio_VBR                off=3229614080       52 ms  nao-zero=65280 0xFF=  256 sha=dd52782b516b0195 head=[f2 3f 48 12 6d b5 f3 40 53 a0 84 e5 cc 2a 3f b7] OEM='m??@S??'
+[2026-11-28 10:51:10] OK    p3_meio                      off=35441868800      43 ms  nao-zero=65280 0xFF=  256 sha=2e0c3c655fdaad2b head=[4a 2e 9e 0b d5 a4 25 59 eb b1 52 fc 74 3b e9 ae] OEM='??%Y??R'
+[2026-11-28 10:51:10] OK    fim_do_disco                 off=67108798464      44 ms  nao-zero=65280 0xFF=    0 sha=6e07ca5166b88851 head=[91 16 00 73 0e 9c bb 21 30 89 cc 84 af 03 77 d6]
+[2026-11-28 10:51:10] OK    espelho_64MiB+8GiB           off=8657043456       42 ms  nao-zero=65152 0xFF=  128 sha=c5828f00f4bba254 head=[05 7e c4 f5 9a f4 7f a7 a4 e1 08 02 3b 6b b3 50]
+[2026-11-28 10:51:10] OK    espelho_64MiB+16GiB          off=17246978048      57 ms  nao-zero=65024 0xFF=  256 sha=27bcb9e5b0c0f3ef head=[f6 5a 8b 10 69 d0 30 42 57 c5 47 e7 c8 4f fc b5]
+[2026-11-28 10:51:10] OK    espelho_64MiB+32GiB          off=34426847232      44 ms  nao-zero=65152 0xFF=  128 sha=d43f839a698ee2c2 head=[10 13 15 da 8f 99 ae 88 b1 8c d9 2d 2e 06 62 7f]
+[2026-11-28 10:51:10] OK    antes_96MiB                  off=100597760        45 ms  nao-zero=65267 0xFF=  330 sha=11e2e14adb9bc3b3 head=[fd ed 12 29 19 f5 62 c9 79 fe ce 95 e2 bc 33 46]
+[2026-11-28 10:51:10] OK    exato_96MiB                  off=100663296        80 ms  nao-zero=65194 0xFF=  292 sha=738955277317a03f head=[25 54 75 16 04 db 3d 6a 56 4a c5 5c 96 95 03 2b]
+[2026-11-28 10:51:10] OK    depois_96MiB+1MiB            off=101711872        45 ms  nao-zero=65042 0xFF=  216 sha=035c983935c14376 head=[23 cb 7b 49 fd 8b 71 0f d6 d8 7d c2 ca 45 a4 1e]
+[2026-11-28 10:51:21] Cartão ainda presente ao final: True
